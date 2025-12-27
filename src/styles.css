@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #22577A;
+  color: white;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+}
+.gallery {
+  display: grid;
+  grid-gap: 12px;
+  padding: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+}
+.thumbnail {
+  width: 100%;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+.thumbnail:hover {
+  transform: scale(1.05);
+}
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modalContent {
+  max-width: 90%;
+  max-height: 90%;
+}
+.modalContent img, .modalContent video {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+button.closeBtn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #fff;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
